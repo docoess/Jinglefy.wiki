@@ -148,3 +148,29 @@
       * So that I can change my opinion on a song once I have had a change of heart
 
 ## Playlists
+
+### Creating Playlists
+
+* As a logged in user, I want to be able to create a new playlist.
+  * When I'm on the `/new-playlist` page:
+    * I can title and create a new empty playlist.
+      * So that I can add individual songs to it.
+
+### Viewing Playlists
+
+* As a logged in user, I want to be able to view all of my created playlists.
+  * When I'm on the `/playlists` page:
+    * I can view a chronologically descending list of my playlists.
+      * So that I can choose which one to listen to or edit/delete.
+
+* As a logged in user, I want to be able to view a specific playlist and its associated songs.
+  * When I'm on the `/playlists/:id` page:
+    * I can view a chronologically ascending list of songs on the specified playlist.
+      * So that I can play any song on the playlist.
+
+### Updating Playlists
+
+* As a logged in user, I want to be able to update my playlists by clicking an Update button associated with a specific playlist on the playlist's details page.
+  * When I'm on the `/playlists/:id` page:
+    * I can click "Edit" to make permanent changes to the playlist's tracks.
+      * So that I can add or remove individual songs from a playlist.
