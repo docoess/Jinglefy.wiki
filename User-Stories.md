@@ -40,19 +40,57 @@
 
 ## Songs
 
+### Creating Songs
+
+* As a logged in user, I want to add a song to one of my albums.
+  * When I'm on the `/albums/:id` page for an album I have created:
+    * I can click on the "Add Songs" button to be taken to a form where I can upload the title and audio file for up to 10 songs I have created
+      * After successfully completing the form with valid data:
+        * I would like to be redirected to the album with the new songs.
+          * So that I know my songs are available to be listened to.
+      * When invalid data is entered on the new songs form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
+          * So that I can try again without having to re-enter data that I previously successfully entered.
+
+### Viewing Songs
+
+* As a logged in _or_ logged out user, I want to listen to a song.
+  * When I'm on the `/album/:id` page for any album:
+    * I can click on a play symbol next to any song to have it start playing.
+      * So that I can enjoy some nice music.
+
+### Updating Songs
+
+* As a logged in user, I want to update information about one of my songs.
+  * When I'm on the `/album/:id` page for an album I created:
+    * I can click on a drop down menu for a song, and click on an "Edit song" button to be taken to a form to update my song title and/or audio file.
+      * After successfully completing the form with valid data:
+        * I would like to be redirected to the album with the updated song.
+          * So that I can see that my song has been successfully updated.
+      * When invalid data is entered on the edit song form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
+          * So that I can try again without having to re-enter data that I previously successfully entered.
+
+### Deleting Songs
+
+* As a logged in user, I want to delete one of my songs.
+  * When I'm on the `/album/:id` page for an album I created:
+    * I can click on a drop down menu for a song, and click on a "Delete song" button to remove the song.
+      * So that I can prevent further listening of my song.
+
 ## Albums
 
 ### Creating Albums
 
 * As a logged in user, I want to create a new album in order to upload a song.
-  *  When I'm on the `/albums/new` page:
+  * When I'm on the `/albums/new` page:
     * I would like to be able to enter my album's title and description, as well as upload a cover image in a user friendly form.
       * On successful completion of the new album form:
-        * I would like to be redirected to the page for my newly created album
+        * I would like to be redirected to the page for my newly created album.
           * So that I can start uploading songs
       * When I enter invalid data on the new-album form:
-        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data
-          * So that I can try again without having to re-enter data that I previously successfully entered
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
+          * So that I can try again without having to re-enter data that I previously successfully entered.
 
 ### Viewing Albums
 
