@@ -42,6 +42,50 @@
 
 ## Albums
 
+### Creating Albums
+
+* As a logged in user, I want to create a new album in order to upload a song.
+  *  When I'm on the `/albums/new` page:
+    * I would like to be able to enter my album's title and description, as well as upload a cover image in a user friendly form.
+      * On successful completion of the new album form:
+        * I would like to be redirected to the page for my newly created album
+          * So that I can start uploading songs
+      * When I enter invalid data on the new-album form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data
+          * So that I can try again without having to re-enter data that I previously successfully entered
+
+### Viewing Albums
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent albums.
+  * When I'm on the `/albums` page:
+    * I can view a selection of [update number] albums.
+      * So that I can browse and discover new music.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific album and the songs contained within.
+  * When I'm on the `/albums/:id` page:
+    * I can view the songs and information of the selected album, as well as listen to the songs of the album.
+      * So that I can enjoy listening to music.
+
+### Updating Albums
+
+* As a logged in user, I want to update an album that I have created.
+  * When I'm on the `/albums/:id` page for an album I have created:
+    * I can click "Edit" to be taken to a form where I can re-enter the title, description, and cover image of my album.
+      * On a successful submission:
+        * I would like to be redirected to my album's page, where I can see the updated data.
+          * So that I can change information about my album when needed.
+      * When I enter invalid data:
+        * I would like the websites to inform me of which fields are invalid, and repopulate the form with my valid entries.
+          * So that I can try again without needing to refill forms I entered valid data into.
+
+### Deleting Albums
+
+* As a logged in user, I want to delete an album that I have created.
+  * When I'm on the `/albums/:id` page for an album I have created:
+    * I can click "Delete" to permanently delete an album I have created.
+      * So that I can remove my album from the internet when I don't want people listening to my music anymore.
+      
+
 ## Likes
 
 ## Playlists
