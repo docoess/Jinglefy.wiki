@@ -55,15 +55,15 @@
 ### Viewing Songs
 
 * As a logged in _or_ logged out user, I want to listen to a song.
-  * When I'm on the `/album/:id` page for any album:
+  * When I'm on the `/album/:id` page for any album or a `/playlists/:id` page for one of my playlists:
     * I can click on a play symbol next to any song to have it start playing.
       * So that I can enjoy some nice music.
 
 ### Updating Songs
 
 * As a logged in user, I want to update information about one of my songs.
-  * When I'm on the `/album/:id` page for an album I created:
-    * I can click on a drop down menu for a song, and click on an "Edit song" button to be taken to a form to update my song title and/or audio file.
+  * When I'm on any page where I can view a song I created:
+    * I can click on a drop down menu for a song I created, and click on an "Edit song" button to be taken to a form to update my song title and audio file.
       * After successfully completing the form with valid data:
         * I would like to be redirected to the album with the updated song.
           * So that I can see that my song has been successfully updated.
@@ -74,7 +74,7 @@
 ### Deleting Songs
 
 * As a logged in user, I want to delete one of my songs.
-  * When I'm on the `/album/:id` page for an album I created:
+  * When I'm on the any page where I can view a song I created:
     * I can click on a drop down menu for a song, and click on a "Delete song" button to remove the song.
       * So that I can prevent further listening of my song.
 
@@ -125,5 +125,26 @@
       
 
 ## Likes
+
+### Viewing Likes
+
+* As a logged in _or_ logged out user, I want to be able to see the likes for each song.
+  * When I'm on any page where I can see songs: 
+    * I can see the likes for each song displayed next to it.
+      * So that I can know how popular a song is.
+
+### Creating Likes
+
+* As a logged in user, I want to be able to like a song.
+  * When I'm on any page where I can see songs:
+    * I can click on a drop down menu next to a song, and click a "Like song" button.
+      * So that I can share my love for a song to the world
+
+### Updating Likes
+
+* As a logged in user, I want to be able to unlike a song.
+  * When I'm on any page where I can see songs:
+    * I can click on a drop down menu next to a song I have liked, and click a "Unlike song" button.
+      * So that I can change my opinion on a song once I have had a change of heart
 
 ## Playlists
