@@ -1,7 +1,6 @@
 # Songs
  * Users should be able to view all songs.
  * Users should be able to upload songs.
- * Users should be able to update their uploaded songs.
  * Users should be able to delete their uploaded songs.
 
 # Albums
